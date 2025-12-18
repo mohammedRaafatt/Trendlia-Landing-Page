@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Trendlia Landing Page - Your gate to the modern-fashioned world 🌟
 
 **Trendlia** is a fashion-first, conversion-focused landing experience that helps modern brands showcase their collections, campaigns, and stories in a bold, on‑trend layout.  
@@ -162,3 +163,6 @@ TrendliaLandingPage/
 <p align="center">
   <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/WEBP/footer.webp" alt="Footer Banner"/>
 </p>
+=======
+# Trendlia-Landing-Page
+>>>>>>> 13bcac586a47b8a65bca1b0816859b6b437d4e57
